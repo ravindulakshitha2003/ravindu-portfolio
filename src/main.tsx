@@ -6,7 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import { Lanyard, Portrait } from './Lanyard';
-import { TechCircuit } from './TechCircuit';
+import { TechMarquee } from './TechMarquee';
 import { profile, skills, type Project } from './content';
 import { AdminPage } from './AdminPage';
 import { ContentImage } from './ContentImage';
@@ -131,7 +131,7 @@ function App() {
         <Lanyard/>
       </section>
       <div className="focus-strip"><div className="container focus-inner"><span>What I work with</span><div><BrainCircuit size={20}/> Agentic AI</div><div><Activity size={20}/> Machine Learning</div><div><Code2 size={20}/> Full-stack</div><div><Cloud size={20}/> AWS</div></div></div>
-      <TechCircuit/>
+      <TechMarquee/>
       <section id="about" className="section about container">
         <div className="about-photo-wrap" data-reveal><Portrait className="about-portrait"/><div className="photo-caption"><span>{profile.name}</span><span><MapPin size={15}/> {profile.location}</span></div></div>
         <div className="about-copy" data-reveal>

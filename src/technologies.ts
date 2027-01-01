@@ -1,4 +1,4 @@
-﻿export type Technology = { name: string; slug: string };
+export type Technology = { name: string; slug: string };
 export type TechnologyGroup = { name: string; items: Technology[] };
 
 // The five categories follow Ravindu's public GitHub profile README.
@@ -33,11 +33,3 @@ export const technologyGroups: TechnologyGroup[] = [
     { name: 'Kubernetes', slug: 'kubernetes' }, { name: 'Canva', slug: 'canva' },
   ] },
 ];
-
-const bySlug = new Map(technologyGroups.flatMap(group => group.items).map(technology => [technology.slug, technology]));
-export const circuitTechnologies = [
-  'java', 'springboot', 'react', 'javascript',
-  'python', 'pytorch', 'tensorflow', 'n8n',
-  'mysql', 'mongodb', 'nodejs', 'kafka',
-  'cplusplus', 'docker', 'kubernetes', 'aws',
-].map(slug => bySlug.get(slug)!);
